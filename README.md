@@ -16,9 +16,6 @@
 ---
 
 
-🤖 ROBOT APOCALYPSE
-
-Ultimate Robot Survival Simulator ☠️
 
 Welcome to Robot Apocalypse, a Python-based survival game project set in a world threatened by robots, aliens and zombies.
 
