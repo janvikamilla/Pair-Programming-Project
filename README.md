@@ -1,3 +1,21 @@
+
+<p align="center">
+  <img src="images/robot-apocalypse-banner.png"
+       alt="Robot Apocalypse Banner"
+       width="100%">
+</p>
+
+<h1 align="center">🤖 ROBOT APOCALYPSE</h1>
+
+<h3 align="center">ULTIMATE ROBOT SURVIVAL SIMULATOR ☠️</h3>
+
+<p align="center">
+  A Python-Based Interactive Survival Game
+</p>
+
+---
+
+
 🤖 ROBOT APOCALYPSE
 
 Ultimate Robot Survival Simulator ☠️
